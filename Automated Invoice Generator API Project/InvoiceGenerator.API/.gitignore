@@ -1,0 +1,27 @@
+﻿# Build folders
+bin/
+obj/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Rider
+.idea/
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local config
+appsettings.Development.json
+
+# Node modules
+node_modules/
+
+# Generated PDFs
+pdf-output/
