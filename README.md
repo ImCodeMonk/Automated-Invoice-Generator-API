@@ -64,6 +64,49 @@ https://localhost:<port>/swagger
 
 ---
 
+## Architecture Diagram
+
+                +----------------------+
+                |        Client        |
+                |  (Postman / Browser) |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |   InvoiceController  |
+                |     API Layer        |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |   Invoice Service    |
+                |   Business Logic     |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |   Domain Models      |
+                |  Invoice / Items     |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |      QuestPDF        |
+                |   PDF Generation     |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |      Hangfire        |
+                | Background Jobs      |
+                +----------+-----------+
+                           |
+                           v
+                +----------------------+
+                |     Invoice PDF      |
+                |    API Response      |
+                +----------------------+
+
 ## Author
 
 ImCodeMonk  
